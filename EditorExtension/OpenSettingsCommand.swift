@@ -38,3 +38,4 @@ func hostAppName() -> String {
     return Bundle.main.object(forInfoDictionaryKey: "HOST_APP_NAME") as? String
         ?? "GitHub Copilot for Xcode"
 }
+import SuperwallKit
